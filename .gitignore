@@ -1,0 +1,24 @@
+# Dependencies and tool caches
+node_modules/
+.vite/
+
+# Test, coverage and build outputs
+coverage/
+coverage-*/
+test-results/
+playwright-report/
+dist/
+
+# Pipeline caches and raw session logs
+.gate-cache/
+projects/*/logs/errors-*.csv
+projects/*/logs/errors-*.json
+!projects/*/logs/errors-*.summary.json
+
+# Secrets and private assistant files
+.env
+.env.*
+!.env.example
+/USER.md
+/MEMORY.md
+/memory/
